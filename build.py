@@ -52,7 +52,7 @@ body{font-family:Manrope,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;co
  background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.7) 50%,transparent 60%);background-size:260% 100%;
  -webkit-mask:url(img/logo-acolchado.webp) center/100% 100% no-repeat;mask:url(img/logo-acolchado.webp) center/100% 100% no-repeat}
 @keyframes pasar{0%{opacity:0;background-position:130% 0}12%{opacity:.9}40%{opacity:0;background-position:-40% 0}100%{opacity:0;background-position:-40% 0}}
-.lema{position:relative;z-index:3;text-align:center;margin:14px 0 32px;font-weight:600;width:81%;margin-left:auto;margin-right:auto;font-size:clamp(14px,4.65vw,20px);white-space:nowrap;letter-spacing:-.015em;line-height:1.2;color:var(--noche);text-shadow:0 0 14px rgba(255,255,255,.85),0 0 28px rgba(255,255,255,.6)}
+.lema{position:relative;z-index:3;text-align:center;margin:0 0 34px;font-weight:600;width:81%;margin-left:auto;margin-right:auto;font-size:clamp(14px,4.65vw,20px);white-space:nowrap;letter-spacing:-.015em;line-height:1.2;color:var(--noche);text-shadow:0 0 14px rgba(255,255,255,.85),0 0 28px rgba(255,255,255,.6)}
 .lema b{color:var(--violeta-osc);font-weight:700;margin-left:.25em}
 /* botones: pildora inflada violeta con borde blanco */
 .botones{position:relative;z-index:3;display:flex;flex-direction:column;gap:12px;width:81%;margin:0 auto}
@@ -87,8 +87,8 @@ body{font-family:Manrope,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;co
 .morabob{position:relative;z-index:4;width:132px;margin:0 -4px 0 0;pointer-events:none;animation:morabob 4.5s ease-in-out infinite;transform-origin:50% 100%}
 .mora{display:block;width:100%;height:auto;filter:drop-shadow(0 14px 12px rgba(30,40,120,.4));transform-origin:50% 100%;transform:rotate(var(--giro,0deg)) translateY(var(--salto,0px)) scale(var(--esc,1));transition:transform .45s cubic-bezier(.34,1.56,.64,1)}
 @keyframes morabob{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(3deg) translateY(-8px)}}
-@media(max-height:860px){.pagina{padding-top:12px;padding-bottom:44px}.logo{width:76%;margin-top:0}.lema{margin-top:10px;margin-bottom:24px}.botones{gap:10px}.boton{min-height:56px}.boton .t b{font-size:17px}.boton .f{width:36px;height:36px}.fila{margin-top:10px}.morabob{width:112px}.redes{padding-bottom:10px}}
-@media(max-height:700px){.pagina{padding-top:10px;padding-bottom:38px}.logo{width:66%;margin-top:0}.lema{margin-top:8px;margin-bottom:18px}.botones{gap:8px}.botones .boton:nth-of-type(1){margin-bottom:4px}.botones .boton:nth-of-type(6){margin-top:4px}.boton{min-height:52px;padding:6px 10px 6px 22px}.boton .t b{font-size:16px}.boton .t small{margin-top:1px;font-size:12px}.boton .f{width:34px;height:34px}.fila{margin-top:6px}.redes a{width:50px;height:50px}.redes{padding-bottom:8px}.morabob{width:100px}}
+@media(max-height:860px){.pagina{padding-top:12px;padding-bottom:44px}.logo{width:76%;margin-top:0}.lema{margin-top:0;margin-bottom:26px}.botones{gap:10px}.boton{min-height:56px}.boton .t b{font-size:17px}.boton .f{width:36px;height:36px}.fila{margin-top:10px}.morabob{width:112px}.redes{padding-bottom:10px}}
+@media(max-height:700px){.pagina{padding-top:10px;padding-bottom:38px}.logo{width:66%;margin-top:0}.lema{margin-top:0;margin-bottom:20px}.botones{gap:8px}.botones .boton:nth-of-type(1){margin-bottom:4px}.botones .boton:nth-of-type(6){margin-top:4px}.boton{min-height:52px;padding:6px 10px 6px 22px}.boton .t b{font-size:16px}.boton .t small{margin-top:1px;font-size:12px}.boton .f{width:34px;height:34px}.fila{margin-top:6px}.redes a{width:50px;height:50px}.redes{padding-bottom:8px}.morabob{width:100px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.boton{opacity:1!important}}
 </style>
 </head>
