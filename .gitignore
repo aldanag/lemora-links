@@ -6,3 +6,4 @@ img/*.png
 
 .vercel
 .env*
+!img/apple-touch-icon.png
