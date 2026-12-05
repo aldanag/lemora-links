@@ -13,7 +13,7 @@ BOTONES = '\n  '.join([
     boton('https://tiendaslemora.com/', 'Web de Lemora', ''),
     boton('https://tiendaslemora.com/basico/', 'Plan Básico', '$12.490 al mes'),
     boton('https://tiendaslemora.com/premium/', 'Plan Premium', '$18.990 al mes'),
-    boton('https://tommytommy.lemora.lat/', 'Tiendas de ejemplo', ''),
+    boton('https://tiendaslemora.com/#tiendas', 'Tiendas de ejemplo', ''),
     boton('https://chat.whatsapp.com/EkqvWq54NmtIfLoa8AlTU9', 'Club de Emprendedores', 'Comunidad con recursos', '', '', WHATSAPP),
     '<!-- OCULTO hasta confirmar el dia: master class -->',
     boton('https://lemora-masterclass.vercel.app', 'Master class: tu tienda para las fiestas', 'Entrá al grupo de WhatsApp.', '', 'hidden'),
