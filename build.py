@@ -84,7 +84,7 @@ body{font-family:Manrope,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;co
 .redes{display:flex;gap:14px;padding-bottom:14px}
 .redes a{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;color:#fff;text-decoration:none;border:__BORDE__;background:var(--violeta);box-shadow:0 10px 18px rgba(24,44,130,.3),inset 0 3px 4px rgba(255,255,255,.4),inset 0 -6px 9px rgba(40,20,140,.38);transition:transform .22s cubic-bezier(.16,1,.3,1)}
 .redes a:hover{transform:translateY(-3px) scale(1.06)}.redes svg{width:22px;height:22px}
-.morabob{position:relative;z-index:4;width:132px;margin:0 -4px 0 0;pointer-events:none;animation:morabob 4.5s ease-in-out infinite;transform-origin:50% 100%}
+.morabob{position:relative;z-index:4;width:132px;margin:0 -4px -10px 0;pointer-events:none;animation:morabob 4.5s ease-in-out infinite;transform-origin:50% 100%}
 .mora{display:block;width:100%;height:auto;filter:drop-shadow(0 14px 12px rgba(30,40,120,.4));transform-origin:50% 100%;transform:rotate(var(--giro,0deg)) translateY(var(--salto,0px)) scale(var(--esc,1));transition:transform .45s cubic-bezier(.34,1.56,.64,1)}
 @keyframes morabob{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(3deg) translateY(-8px)}}
 @media(max-height:860px){.pagina{padding-top:12px;padding-bottom:44px}.logo{width:76%;margin-top:0}.lema{margin-top:0;margin-bottom:26px}.botones{gap:10px}.boton{min-height:56px}.boton .t b{font-size:17px}.boton .f{width:36px;height:36px}.fila{margin-top:10px}.morabob{width:112px}.redes{padding-bottom:10px}}
