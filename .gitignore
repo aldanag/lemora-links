@@ -1,0 +1,5 @@
+pruebas/
+logo_paths.txt
+img/*.png
+!img/favicon.png
+.vercel
