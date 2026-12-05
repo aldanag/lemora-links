@@ -49,7 +49,7 @@ body{font-family:Manrope,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;co
 .botones .boton:nth-of-type(1){background:var(--lila);color:var(--noche);box-shadow:0 10px 18px rgba(14,10,50,.4),inset 0 4px 5px #fff,inset 0 -8px 12px rgba(108,79,212,.35)}
 .botones .boton:nth-of-type(1) .t small{color:#4f4a5e}
 .boton[hidden]{display:none}
-.boton:focus-visible,.fila a:focus-visible{outline:3px solid var(--noche);outline-offset:4px}
+.boton:focus-visible,.redes a:focus-visible{outline:3px solid var(--noche);outline-offset:4px}
 /* agrupar por funcion sin cambiar tamanos: probar solo arriba, informacion en el medio, comunidad aparte */
 .botones .boton:nth-of-type(1){margin-bottom:10px}.botones .boton:nth-of-type(6){margin-top:10px}
 ::selection{background:var(--violeta);color:#fff}
@@ -57,14 +57,15 @@ body{font-family:Manrope,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;co
 .botones .boton:nth-of-type(1){animation-delay:.15s}.botones .boton:nth-of-type(2){animation-delay:.28s}.botones .boton:nth-of-type(3){animation-delay:.4s}
 .botones .boton:nth-of-type(4){animation-delay:.52s}.botones .boton:nth-of-type(5){animation-delay:.64s}.botones .boton:nth-of-type(6){animation-delay:.76s}
 /* pie */
-.fila{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;width:81%;margin:12px auto 0;padding:0}
-.fila a{flex:none;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;color:#fff;text-decoration:none;border:0;background:var(--violeta);box-shadow:0 10px 18px rgba(24,44,130,.3),inset 0 3px 4px rgba(255,255,255,.4),inset 0 -6px 9px rgba(40,20,140,.38);transition:transform .22s cubic-bezier(.16,1,.3,1)}
-.fila a:hover{transform:translateY(-3px) scale(1.06)}.fila a svg{width:22px;height:22px}
-.morabob{position:relative;z-index:4;width:132px;margin:0 0 -10px;pointer-events:none;animation:morabob 4.5s ease-in-out infinite;transform-origin:50% 100%}
+.fila{position:relative;z-index:3;display:flex;align-items:flex-end;justify-content:space-between;width:81%;margin:12px auto 0;padding:0}
+.redes{display:flex;gap:14px;padding-bottom:14px}
+.redes a{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;color:#fff;text-decoration:none;border:0;background:var(--violeta);box-shadow:0 10px 18px rgba(24,44,130,.3),inset 0 3px 4px rgba(255,255,255,.4),inset 0 -6px 9px rgba(40,20,140,.38);transition:transform .22s cubic-bezier(.16,1,.3,1)}
+.redes a:hover{transform:translateY(-3px) scale(1.06)}.redes svg{width:22px;height:22px}
+.morabob{position:relative;z-index:4;width:132px;margin:0 -4px -10px 0;pointer-events:none;animation:morabob 4.5s ease-in-out infinite;transform-origin:50% 100%}
 .mora{display:block;width:100%;height:auto;filter:drop-shadow(0 14px 12px rgba(30,40,120,.4));transform-origin:50% 100%;transform:rotate(var(--giro,0deg)) translateY(var(--salto,0px)) scale(var(--esc,1));transition:transform .45s cubic-bezier(.34,1.56,.64,1)}
 @keyframes morabob{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(3deg) translateY(-8px)}}
-@media(max-height:860px){.pagina{padding-top:12px;padding-bottom:44px}.logo{width:76%;margin-top:0}.lema{margin-top:0;margin-bottom:26px}.botones{gap:10px}.boton{min-height:56px}.boton .t b{font-size:17px}.boton .f{width:36px;height:36px}.fila{margin-top:10px}.morabob{width:112px}}
-@media(max-height:700px){.pagina{padding-top:10px;padding-bottom:38px}.logo{width:66%;margin-top:0}.lema{margin-top:0;margin-bottom:20px}.botones{gap:8px}.botones .boton:nth-of-type(1){margin-bottom:4px}.botones .boton:nth-of-type(6){margin-top:4px}.boton{min-height:52px;padding:6px 10px 6px 22px}.boton .t b{font-size:16px}.boton .t small{margin-top:1px;font-size:12px}.boton .f{width:34px;height:34px}.fila{margin-top:6px}.fila a{flex:none;width:50px;height:50px}.redes{padding-bottom:8px}.morabob{width:100px}}
+@media(max-height:860px){.pagina{padding-top:12px;padding-bottom:44px}.logo{width:76%;margin-top:0}.lema{margin-top:0;margin-bottom:26px}.botones{gap:10px}.boton{min-height:56px}.boton .t b{font-size:17px}.boton .f{width:36px;height:36px}.fila{margin-top:10px}.morabob{width:112px}.redes{padding-bottom:10px}}
+@media(max-height:700px){.pagina{padding-top:10px;padding-bottom:38px}.logo{width:66%;margin-top:0}.lema{margin-top:0;margin-bottom:20px}.botones{gap:8px}.botones .boton:nth-of-type(1){margin-bottom:4px}.botones .boton:nth-of-type(6){margin-top:4px}.boton{min-height:52px;padding:6px 10px 6px 22px}.boton .t b{font-size:16px}.boton .t small{margin-top:1px;font-size:12px}.boton .f{width:34px;height:34px}.fila{margin-top:6px}.redes a{width:50px;height:50px}.redes{padding-bottom:8px}.morabob{width:100px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.boton{opacity:1!important}}
 </style>
 </head>
@@ -89,9 +90,11 @@ body{font-family:Manrope,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;co
  </nav>
 
  <div class="fila">
+ <div class="redes">
   <a href="https://www.instagram.com/lemora.lat" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg></a>
- <div class="morabob"><img class="mora" id="mora" src="img/mora.webp" alt="" width="480" height="452" loading="lazy" decoding="async"></div>
   <a href="https://www.tiktok.com/@lemora.lat" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.2v13.1a2.9 2.9 0 1 1-2-2.8V9a6.2 6.2 0 1 0 5.2 6.1V8.5a7.4 7.4 0 0 0 4.3 1.4V6.7A4.3 4.3 0 0 1 16.6 2z"/></svg></a>
+ </div>
+ <div class="morabob"><img class="mora" id="mora" src="img/mora.webp" alt="" width="480" height="452" loading="lazy" decoding="async"></div>
  </div>
 </main>
 
