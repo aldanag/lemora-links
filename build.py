@@ -52,18 +52,18 @@ body{font-family:Manrope,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;co
  background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.7) 50%,transparent 60%);background-size:260% 100%;
  -webkit-mask:url(img/logo-acolchado.webp) center/100% 100% no-repeat;mask:url(img/logo-acolchado.webp) center/100% 100% no-repeat}
 @keyframes pasar{0%{opacity:0;background-position:130% 0}12%{opacity:.9}40%{opacity:0;background-position:-40% 0}100%{opacity:0;background-position:-40% 0}}
-.lema{position:relative;z-index:3;text-align:center;margin:12px 0 20px;font-weight:600;font-size:23px;letter-spacing:-.015em;line-height:1.2;color:var(--noche);text-shadow:0 0 14px rgba(255,255,255,.85),0 0 28px rgba(255,255,255,.6)}
-.lema b{color:var(--violeta-osc);font-weight:700}
+.lema{position:relative;z-index:3;text-align:center;margin:12px 0 20px;font-weight:600;font-size:clamp(15px,4.8vw,21px);white-space:nowrap;letter-spacing:-.015em;line-height:1.2;color:var(--noche);text-shadow:0 0 14px rgba(255,255,255,.85),0 0 28px rgba(255,255,255,.6)}
+.lema b{color:var(--violeta-osc);font-weight:700;margin-left:.25em}
 /* botones: pildora inflada violeta con borde blanco */
-.botones{position:relative;z-index:3;display:flex;flex-direction:column;gap:12px}
+.botones{position:relative;z-index:3;display:flex;flex-direction:column;gap:12px;width:90%;margin:0 auto}
 .boton{position:relative;display:flex;align-items:center;gap:10px;min-height:62px;padding:8px 12px 8px 24px;border-radius:999px;text-decoration:none;color:#fff;
  border:__BORDE__;background:var(--noche);box-shadow:0 10px 18px rgba(14,10,50,.4),inset 0 4px 5px rgba(255,255,255,.22),inset 0 -8px 12px rgba(0,0,0,.5);
  transition:transform .22s cubic-bezier(.16,1,.3,1);animation:entrar .7s cubic-bezier(.16,1,.3,1) both}
 .boton:active{transform:scale(.97)}
 @media(hover:hover){.boton:hover{transform:translateY(-3px)}}
 .boton .t{flex:1;line-height:1.2}
-.boton .t b{display:block;font-size:19px;font-weight:600;letter-spacing:-.01em}
-.boton .t small{display:block;margin-top:3px;font-size:14px;font-weight:500;color:#DFD8F8}
+.boton .t b{display:block;font-size:18px;font-weight:600;letter-spacing:-.01em}
+.boton .t small{display:block;margin-top:3px;font-size:13px;font-weight:500;color:#DFD8F8}
 .boton .f{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--lila);color:var(--violeta);box-shadow:0 3px 6px rgba(0,0,0,.35),inset 0 2px 3px rgba(255,255,255,.9),inset 0 -4px 6px rgba(108,79,212,.4)}
 .boton .f svg{width:20px;height:20px}
 .boton .f.wa svg{width:19px;height:19px;transform:translate(.5px,-.5px)}
@@ -80,15 +80,15 @@ body{font-family:Manrope,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;co
 .botones .boton:nth-of-type(1){animation-delay:.15s}.botones .boton:nth-of-type(2){animation-delay:.28s}.botones .boton:nth-of-type(3){animation-delay:.4s}
 .botones .boton:nth-of-type(4){animation-delay:.52s}.botones .boton:nth-of-type(5){animation-delay:.64s}.botones .boton:nth-of-type(6){animation-delay:.76s}
 /* pie */
-.fila{position:relative;z-index:3;display:flex;align-items:flex-end;justify-content:space-between;margin-top:16px;padding:0 6px}
+.fila{position:relative;z-index:3;display:flex;align-items:flex-end;justify-content:space-between;width:90%;margin:16px auto 0;padding:0 2px}
 .redes{display:flex;gap:14px;padding-bottom:14px}
 .redes a{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;color:#fff;text-decoration:none;border:__BORDE__;background:var(--violeta);box-shadow:0 10px 18px rgba(24,44,130,.3),inset 0 3px 4px rgba(255,255,255,.4),inset 0 -6px 9px rgba(40,20,140,.38);transition:transform .22s cubic-bezier(.16,1,.3,1)}
 .redes a:hover{transform:translateY(-3px) scale(1.06)}.redes svg{width:22px;height:22px}
 .morabob{position:relative;z-index:4;width:132px;pointer-events:none;animation:morabob 4.5s ease-in-out infinite;transform-origin:50% 100%}
 .mora{display:block;width:100%;height:auto;filter:drop-shadow(0 14px 12px rgba(30,40,120,.4));transform-origin:50% 100%;transform:rotate(var(--giro,0deg)) translateY(var(--salto,0px)) scale(var(--esc,1));transition:transform .45s cubic-bezier(.34,1.56,.64,1)}
 @keyframes morabob{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(3deg) translateY(-8px)}}
-@media(max-height:860px){.pagina{padding-top:12px;padding-bottom:20px}.logo{width:76%;margin-top:0}.lema{margin:8px 0 14px;font-size:21px}.botones{gap:10px}.boton{min-height:56px}.boton .t b{font-size:18px}.boton .f{width:36px;height:36px}.fila{margin-top:10px}.morabob{width:112px}.redes{padding-bottom:10px}}
-@media(max-height:700px){.pagina{padding-top:10px;padding-bottom:16px}.logo{width:66%;margin-top:0}.lema{margin:6px 0 10px;font-size:20px}.botones{gap:8px}.botones .boton:nth-of-type(1){margin-bottom:4px}.botones .boton:nth-of-type(6){margin-top:4px}.boton{min-height:52px;padding:6px 10px 6px 22px}.boton .t b{font-size:17px}.boton .t small{margin-top:1px;font-size:13px}.boton .f{width:34px;height:34px}.fila{margin-top:6px}.redes a{width:50px;height:50px}.redes{padding-bottom:8px}.morabob{width:100px}}
+@media(max-height:860px){.pagina{padding-top:12px;padding-bottom:20px}.logo{width:76%;margin-top:0}.lema{margin:8px 0 14px}.botones{gap:10px}.boton{min-height:56px}.boton .t b{font-size:17px}.boton .f{width:36px;height:36px}.fila{margin-top:10px}.morabob{width:112px}.redes{padding-bottom:10px}}
+@media(max-height:700px){.pagina{padding-top:10px;padding-bottom:16px}.logo{width:66%;margin-top:0}.lema{margin:6px 0 10px}.botones{gap:8px}.botones .boton:nth-of-type(1){margin-bottom:4px}.botones .boton:nth-of-type(6){margin-top:4px}.boton{min-height:52px;padding:6px 10px 6px 22px}.boton .t b{font-size:16px}.boton .t small{margin-top:1px;font-size:12px}.boton .f{width:34px;height:34px}.fila{margin-top:6px}.redes a{width:50px;height:50px}.redes{padding-bottom:8px}.morabob{width:100px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.boton{opacity:1!important}}
 </style>
 </head>
@@ -99,7 +99,7 @@ body{font-family:Manrope,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;co
 
  <div class="logo" role="img" aria-label="Lemora"><img src="img/logo-acolchado.webp" alt="" draggable="false" width="1000" height="333" fetchpriority="high"><div class="brillo"></div></div>
 
- <p class="lema">Tu tienda online.<br><b>Sin comisiones.</b></p>
+ <p class="lema">Tu tienda online. <b>Sin comisiones.</b></p>
 
  <nav class="botones" aria-label="Links de Lemora">
   __BOTONES__
